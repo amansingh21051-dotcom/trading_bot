@@ -1,0 +1,6 @@
+2026-07-03 19:14:40 | INFO     | bot.orders | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-03 19:14:40 | INFO     | bot.orders | Order response: {'orderId': 5001234567, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.010', 'avgPrice': '60123.40'}
+2026-07-03 19:14:40 | INFO     | bot.orders | Order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'quantity': 0.5, 'type': 'LIMIT', 'price': 3000.0, 'timeInForce': 'GTC'}
+2026-07-03 19:14:40 | INFO     | bot.orders | Order response: {'orderId': 5001234999, 'symbol': 'ETHUSDT', 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
+2026-07-03 19:14:40 | INFO     | bot.orders | Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'STOP', 'price': 49000.0, 'stopPrice': 49500.0, 'timeInForce': 'GTC'}
+2026-07-03 19:14:40 | INFO     | bot.orders | Order response: {'orderId': 5001235111, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
